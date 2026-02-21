@@ -1,0 +1,120 @@
+{
+  "id": "med-01",
+  "title": "Medicina Geral — Pro #1",
+  "description": "Termos de medicina geral com múltiplos cruzamentos.",
+  "size": { "rows": 15, "cols": 15 },
+  "entries": [
+    {
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "DIAGNOSTICO",
+      "clue": "Conclusão clínica baseada em sinais, sintomas e exames."
+    },
+    {
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "SUTURA",
+      "clue": "Fechamento de ferida por pontos/grampos."
+    },
+    {
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MENINGITE",
+      "clue": "Inflamação/infeção das meninges (pode cursar com rigidez de nuca)."
+    },
+    {
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "NEFRON",
+      "clue": "Unidade funcional do rim (filtração e reabsorção)."
+    },
+    {
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "PRESSAO",
+      "clue": "Força exercida pelo sangue contra a parede arterial."
+    },
+    {
+      "direction": "down",
+      "row": 4,
+      "col": 12,
+      "answer": "ANALGESIA",
+      "clue": "Alívio/controle da dor (com ou sem fármacos)."
+    },
+    {
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "TROMBOSE",
+      "clue": "Formação de trombo intravascular com obstrução parcial/total."
+    },
+    {
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "ULTRASSOM",
+      "clue": "Método de imagem por ondas sonoras (USG)."
+    },
+    {
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "IMUNIDADE",
+      "clue": "Capacidade do organismo de reconhecer e responder a antígenos."
+    },
+    {
+      "direction": "down",
+      "row": 9,
+      "col": 5,
+      "answer": "VACINA",
+      "clue": "Imunobiológico usado para prevenir doenças infecciosas."
+    },
+    {
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "CIRURGIA",
+      "clue": "Especialidade/intervenção baseada em procedimentos operatórios."
+    },
+    {
+      "direction": "down",
+      "row": 5,
+      "col": 14,
+      "answer": "TERAPIA",
+      "clue": "Conjunto de medidas para tratar uma doença (farmacológica ou não)."
+    },
+    {
+      "direction": "across",
+      "row": 10,
+      "col": 7,
+      "answer": "SEPSIS",
+      "clue": "Disfunção orgânica ameaçadora à vida por resposta desregulada à infecção."
+    },
+    {
+      "direction": "across",
+      "row": 12,
+      "col": 5,
+      "answer": "ISQUEMIA",
+      "clue": "Redução do fluxo sanguíneo com hipóxia tecidual."
+    },
+    {
+      "direction": "across",
+      "row": 14,
+      "col": 5,
+      "answer": "ANATOMIA",
+      "clue": "Área que estuda a estrutura do corpo humano."
+    },
+    {
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "NEUTROFILO",
+      "clue": "Leucócito típico da inflamação aguda, importante contra bactérias."
+    }
+  ]
+}
