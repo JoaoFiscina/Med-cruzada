@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Palavras Cruzadas — Medicina</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div>
+        <h1 class="title">Palavras Cruzadas — Medicina Geral (Engine)</h1>
+        <p class="subtitle">
+          Engine modular: cada cruzadinha fica em <code>puzzles/*.json</code>. <br />
+          Setas navegam, Backspace apaga/volta, digitar avança. Clique nas pistas para focar.
+        </p>
+      </div>
+
+      <div class="headerRight">
+        <div class="pill" id="pillMeta">🩺 carregando…</div>
+
+        <label class="selectWrap">
+          <span>Puzzle</span>
+          <select id="puzzleSelect" aria-label="Selecionar palavras cruzadas"></select>
+        </label>
+      </div>
+    </header>
+
+    <section class="card gridCard">
+      <div class="controls">
+        <div class="btnRow">
+          <button class="btn" id="checkBtn">Verificar</button>
+          <button class="btn" id="clearBtn">Limpar</button>
+          <button class="btn" id="revealBtn">Revelar</button>
+          <button class="btn subtle" id="revealOneBtn" title="Revela 1 letra aleatória">Dar 1 pista</button>
+        </div>
+
+        <div class="status" id="status">Carregando puzzle…</div>
+      </div>
+
+      <div class="legend">
+        <span class="legItem"><span class="dot ok"></span>correto</span>
+        <span class="legItem"><span class="dot bad"></span>incorreto</span>
+        <span class="legItem"><span class="dot focus"></span>foco</span>
+      </div>
+
+      <div class="gridShell">
+        <div id="grid" class="cwGrid" aria-label="Grade de palavras cruzadas"></div>
+      </div>
+
+      <p class="hint">Respostas sem acentos (ex.: <code>HIPERTENSAO</code>, <code>INFECCAO</code>).</p>
+
+      <div class="errorBox" id="errorBox" hidden>
+        <strong>Erro ao montar a grade:</strong>
+        <pre id="errorText"></pre>
+      </div>
+    </section>
+
+    <aside class="card cluesCard">
+      <h2 class="h2">Definições</h2>
+
+      <div class="cluesCols">
+        <div>
+          <h3 class="h3">Horizontais</h3>
+          <ol class="clueList" id="acrossList"></ol>
+        </div>
+        <div>
+          <h3 class="h3">Verticais</h3>
+          <ol class="clueList" id="downList"></ol>
+        </div>
+      </div>
+
+      <p class="small">
+        Dica: clique numa pista para destacar a palavra e navegar só nela.
+      </p>
+    </aside>
+  </div>
+
+  <script type="module" src="./engine.js"></script>
+</body>
+</html>
